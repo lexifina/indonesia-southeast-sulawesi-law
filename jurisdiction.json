@@ -1,0 +1,8 @@
+{
+  "path": "id-sg",
+  "code": "ID-SG",
+  "name": "Southeast Sulawesi (Indonesia)",
+  "level": "province",
+  "repo": "https://github.com/lexifina/indonesia-southeast-sulawesi-law",
+  "build": "built: Peraturan Daerah (Perda) of the kabupaten and kota of Provinsi Sulawesi Tenggara, as enacted, Indonesian text, each unit from its own JDIH website (regencies/<unit>, cities/<unit>)"
+}

@@ -1,0 +1,18 @@
+{
+ "country": "ID-SG",
+ "name": "Southeast Sulawesi (Indonesia)",
+ "tz": "Asia/Makassar",
+ "future_branch": "future",
+ "publisher": "JDIH kabupaten and kota of Provinsi Sulawesi Tenggara",
+ "history": "as-enacted",
+ "units": [
+  {
+   "id": "konawe",
+   "folder": "regencies/konawe",
+   "name": "Kabupaten Konawe",
+   "code": "ID-SG-KONAWE",
+   "source": "jdih.konawekab.go.id",
+   "official_code": "74.02"
+  }
+ ]
+}

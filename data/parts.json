@@ -1,0 +1,11 @@
+{
+ "parts": {
+  "40-konawe.json": {
+   "acts": [
+    "regencies/konawe/perda-2026-002-perlindungan-lahan-pertanian-pangan-berkelanjutan"
+   ],
+   "sha256": "b48daf58a5c06c1409ac919db3eb9bc1c499fedb02c46dc1e9e2ed133ca58198"
+  }
+ },
+ "schema": 1
+}

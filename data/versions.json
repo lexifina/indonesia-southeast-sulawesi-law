@@ -1,0 +1,20 @@
+{
+ "country": "ID-SG",
+ "acts": [
+  {
+   "slug": "regencies/konawe/perda-2026-002-perlindungan-lahan-pertanian-pangan-berkelanjutan",
+   "unit": "konawe",
+   "short": "Perda Konawe Regency 2/2026",
+   "title": "PERATURAN DAERAH KABUPATEN KONAWE NOMOR 2 TAHUN 2026 TENTANG PERLINDUNGAN LAHAN PERTANIAN PANGAN BERKELANJUTAN",
+   "url": "https://jdih.konawekab.go.id/dokumen/view?id=94",
+   "versions": [
+    {
+     "from": "2026-06-10",
+     "units": 68,
+     "source_url": "https://jdih.konawekab.go.id/common/dokumen/2026pd7402002.pdf",
+     "sha256": "0e3beb1a5b2cec6f29978dab3f44b54d0c745f980808bf156e253bc434c700a5"
+    }
+   ]
+  }
+ ]
+}
